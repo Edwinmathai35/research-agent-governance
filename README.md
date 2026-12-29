@@ -41,7 +41,7 @@ A human investigator and coordinating assistant assign bounded work. Use relevan
 
 ## Quickstart
 
-Requirements: Python 3.9 or later, standard library only. No paid API, external model, internet connection or package installation is required for the validator. This repository does not invoke or install AI models; the generated prompt can be used with an authorized tool or human/AI research team.
+Requirements: Python 3.11–3.13 (supported CI matrix), standard library only. No paid API, external model, internet connection or package installation is required for the validator. This repository does not invoke or install AI models; the generated prompt can be used with an authorized tool or human/AI research team.
 
 Clone the public repository and run the local checks:
 
