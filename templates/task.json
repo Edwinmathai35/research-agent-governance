@@ -1,0 +1,32 @@
+{
+  "task_id": "REPLACE",
+  "agent_id": "RD",
+  "objective_id": "REPLACE with approved project code",
+  "objective_ref": "REPLACE with exact source version and locator",
+  "approved_question": "REPLACE with exact question",
+  "description": "REPLACE with bounded assignment",
+  "mode": "desk_proposal",
+  "inputs": [
+    {
+      "reference": "REPLACE",
+      "version": "REPLACE",
+      "access_status": "authorized"
+    }
+  ],
+  "scope_limits": [
+    "REPLACE"
+  ],
+  "acceptance_tests": [
+    {
+      "id": "AT-01",
+      "criterion": "REPLACE with measurable test"
+    }
+  ],
+  "deliverable": "REPLACE",
+  "owner": "REPLACE",
+  "deadline": "YYYY-MM-DD",
+  "approval_reference": "not_required_for_desk_proposal",
+  "synthetic_data": false,
+  "requires_human_acceptance": true,
+  "pre_execution_comprehension": null
+}

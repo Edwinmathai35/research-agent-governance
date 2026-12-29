@@ -1,0 +1,36 @@
+{
+  "task_id": "BOOTSTRAP-EXAMPLE-001",
+  "agent_id": "RD",
+  "objective_id": "UNVERIFIED",
+  "objective_ref": "UNVERIFIED",
+  "approved_question": "UNVERIFIED",
+  "description": "Inventory accessible authorized records; identify exact objective, source versions and required approvals. No scientific analysis.",
+  "mode": "source_reconciliation",
+  "inputs": [
+    {
+      "reference": "PROJECT_BASELINE.md (public context template, not approved source)",
+      "version": "1.0.0",
+      "access_status": "authorized"
+    }
+  ],
+  "scope_limits": [
+    "Source reconciliation only; no scientific claims, method decisions or physical research",
+    "G0 remains blocked until actual source records are verified"
+  ],
+  "acceptance_tests": [
+    {
+      "id": "AT-01",
+      "criterion": "Distinguish verified source versions and unverified gaps"
+    },
+    {
+      "id": "AT-02",
+      "criterion": "Map each missing record to owner, requested evidence and next action"
+    }
+  ],
+  "deliverable": "Source inventory and gap register",
+  "owner": "Research Director",
+  "deadline": "2030-01-01",
+  "approval_reference": "not_required_for_desk_proposal",
+  "synthetic_data": false,
+  "requires_human_acceptance": false
+}

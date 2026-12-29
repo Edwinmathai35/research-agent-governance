@@ -1,0 +1,41 @@
+{
+  "version": "1.0",
+  "agents": {
+    "RD": {
+      "name": "Research Director",
+      "profile": "agents/research_director.md"
+    },
+    "LI": {
+      "name": "Literature Intelligence",
+      "profile": "agents/literature_intelligence.md"
+    },
+    "ED": {
+      "name": "Experimental Design",
+      "profile": "agents/experimental_design.md"
+    },
+    "LM": {
+      "name": "Research Methods & Measurement",
+      "profile": "agents/research_methods_measurement.md"
+    },
+    "SA": {
+      "name": "Statistical Analysis",
+      "profile": "agents/statistical_analysis.md"
+    },
+    "SW": {
+      "name": "Scientific Writing",
+      "profile": "agents/scientific_writing.md"
+    },
+    "IR": {
+      "name": "Independent Reviewer",
+      "profile": "agents/independent_reviewer.md"
+    },
+    "RA": {
+      "name": "Research Auditor",
+      "profile": "agents/research_auditor.md"
+    },
+    "PM": {
+      "name": "Project Manager",
+      "profile": "agents/project_manager.md"
+    }
+  }
+}

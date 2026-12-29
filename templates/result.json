@@ -1,0 +1,65 @@
+{
+  "task_id": "REPLACE",
+  "agent_id": "RD",
+  "status": "ready_for_review",
+  "objective_id": "REPLACE",
+  "scope_summary": "REPLACE",
+  "artifacts": [
+    {
+      "reference": "REPLACE",
+      "version": "REPLACE"
+    }
+  ],
+  "acceptance_tests": [
+    {
+      "id": "AT-01",
+      "outcome": "pass",
+      "evidence": "REPLACE"
+    }
+  ],
+  "method_decisions": [],
+  "method_decisions_na_reason": "REPLACE only if not applicable",
+  "claims": [],
+  "claims_na_reason": "REPLACE only if no substantive claims",
+  "anti_drift_checks": [
+    {
+      "id": 1,
+      "outcome": "pass",
+      "evidence": "REPLACE"
+    },
+    {
+      "id": 2,
+      "outcome": "pass",
+      "evidence": "REPLACE"
+    },
+    {
+      "id": 3,
+      "outcome": "pass",
+      "evidence": "REPLACE"
+    },
+    {
+      "id": 4,
+      "outcome": "pass",
+      "evidence": "REPLACE"
+    },
+    {
+      "id": 5,
+      "outcome": "pass",
+      "evidence": "REPLACE"
+    },
+    {
+      "id": 6,
+      "outcome": "pass",
+      "evidence": "REPLACE"
+    }
+  ],
+  "issues": [],
+  "independent_review": null,
+  "human_acceptance": null,
+  "next_action": "REPLACE",
+  "synthetic_data": false,
+  "human_comprehension": null,
+  "objective_ref": "REPLACE",
+  "approved_question": "REPLACE",
+  "task_fingerprint": "REPLACE using assembled prompt"
+}

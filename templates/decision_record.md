@@ -1,0 +1,15 @@
+# Scientific decision / deviation record
+- Decision ID, task ID, objective ID and source version:
+- Date, owner, status: proposed / approved / rejected / superseded
+- Decision and exact question/estimand/measurement addressed:
+- Original approved specification (if change) and proposed replacement:
+- Scientific rationale and why the chosen method fits:
+- Expected outcomes and what null/adverse/conflicting outcomes would imply:
+- Alternatives (including retaining current method) and reasons not chosen:
+- Evidence and precise sources/versions/locations:
+- Assumptions, uncertainty and limitations:
+- Effects on validity, participant or animal welfare, analysis, dependencies and interpretation:
+- Proposed validation test and acceptance threshold:
+- Required approval(s), approver, verified record, date and status:
+- Independent reviewer finding, corrective action, evidence of closure:
+- Final disposition and links to superseded/new artifacts:

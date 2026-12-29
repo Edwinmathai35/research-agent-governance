@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.env.*
+project_context.local.md
+private/
+data/
+outputs/
+demo-output/
+agent_prompt.md
+*.local.json
+*.local.md
+*.pem
+*.key
+.DS_Store

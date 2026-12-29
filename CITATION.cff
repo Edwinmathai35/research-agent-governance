@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use this software in research, cite the released version and describe your actual use."
+title: "Research Agent Governance"
+authors:
+  - family-names: "Mathai"
+    given-names: "Edwin"
+version: "1.0.0"
+date-released: 2026-12-29
+license: MIT
+type: software
+repository-code: "https://github.com/Edwinmathai35/research-agent-governance"
+abstract: "Model-agnostic role instructions and structural validation tools for investigator-led, evidence-grounded research workflows."
