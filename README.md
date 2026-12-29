@@ -1,5 +1,5 @@
 # Research Agent Governance
-
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25768894.svg)](https://doi.org/10.5281/zenodo.25768894)
 **Version 1.0.0 | Project creator and maintainer: [Edwin Mathai](https://github.com/Edwinmathai35)**
 
 A transparent, model-agnostic framework for using coordinated AI agents in academic and applied research **without letting the research question, methods, evidence or scientific conclusions drift**.
